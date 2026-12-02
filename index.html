@@ -3,9 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Thoughtful everyday essentials, picked for you.">
+    <title>Good Goods — Everyday, made better</title>
+    <link rel="stylesheet" href="/index.css">
+    <script src="/app.js" defer></script>
 </head>
 <body>
-    
+    <header class="site-header">
+        <a class="brand" href="/" aria-label="Good Goods home"><span class="brand-mark">g.</span> good goods</a>
+        <nav aria-label="Main navigation">
+            <a href="#shop">Shop</a>
+            <a href="#about">Our story</a>
+        </nav>
+        <a class="bag-link" href="#bag">Your bag <span id="bag-count" class="bag-count">0</span></a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">GOOD THINGS, EVERY DAY</p>
+                <h1>A little better<br>for your everyday.</h1>
+                <p>Thoughtful essentials, made to be used, loved, and used again.</p>
+                <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <span class="hero-sun"></span>
+                <span class="hero-shape hero-shape-one"></span>
+                <span class="hero-shape hero-shape-two"></span>
+                <span class="hero-art-label">MADE FOR<br>REAL LIFE</span>
+            </div>
+            <div class="hero-note">Small comforts.<br>Big everyday energy.</div>
+        </section>
+
+        <section id="shop" class="shop-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE GOOD GOODS EDIT</p>
+                    <h2>Find your new favorite.</h2>
+                </div>
+                <p class="section-note">A few well-made things that make every day feel a little brighter.</p>
+            </div>
+            <p id="products-status" class="status-message" role="status">Loading the good stuff...</p>
+            <div id="product-grid" class="product-grid" aria-live="polite"></div>
+        </section>
+
+        <section id="about" class="promise">
+            <span class="promise-icon" aria-hidden="true">✳</span>
+            <div>
+                <p class="eyebrow">OUR LITTLE PROMISE</p>
+                <h2>Less, but better.</h2>
+                <p>We look for useful, feel-good pieces made to earn their place in your everyday routine.</p>
+            </div>
+            <a href="#shop" class="text-link">Meet your next favorite <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section id="bag" class="bag-section">
+            <div class="bag-heading">
+                <div>
+                    <p class="eyebrow">READY WHEN YOU ARE</p>
+                    <h2>Your bag.</h2>
+                </div>
+                <p>Good picks. No rush.</p>
+            </div>
+            <div class="bag-layout">
+                <div id="cart-items" class="cart-items">
+                    <p class="empty-bag">Your bag is taking a little breather. Add something lovely above.</p>
+                </div>
+                <form id="checkout-form" class="checkout-form">
+                    <h3>Make it yours</h3>
+                    <label for="customer-name">Your name</label>
+                    <input id="customer-name" name="name" autocomplete="name" required maxlength="80" placeholder="Alex Morgan">
+                    <label for="customer-email">Email address</label>
+                    <input id="customer-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="alex@example.com">
+                    <div class="total-row"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+                    <button class="button button-dark checkout-button" type="submit">Place demo order <span aria-hidden="true">→</span></button>
+                    <p class="checkout-note">Demo checkout — no payment details needed.</p>
+                    <p id="order-status" class="status-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="/"><span class="brand-mark">g.</span> good goods</a>
+        <p>Everyday made a little better. © <span id="year"></span> Good Goods</p>
+        <a href="#shop">Back to the good stuff ↑</a>
+    </footer>
 </body>
 </html>
